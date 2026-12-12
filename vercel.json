@@ -1,0 +1,1 @@
+{"framework":"angular","buildCommand":"npm run build","outputDirectory":"dist/com99-simulador/browser","rewrites":[{"source":"/(.*)","destination":"/index.html"}]}

@@ -1,0 +1,2780 @@
+[
+  {
+    "id": "ms-dos-01",
+    "topic": "ms-dos",
+    "level": "fundamental",
+    "prompt": "¿Qué comando de CMD muestra el contenido textual de un archivo sin modificarlo?",
+    "options": [
+      "DIR",
+      "TREE",
+      "REN",
+      "TYPE",
+      "ATTRIB",
+      "LABEL"
+    ],
+    "correct": 3,
+    "explanation": "TYPE envía el contenido a la salida estándar."
+  },
+  {
+    "id": "ms-dos-02",
+    "topic": "ms-dos",
+    "level": "fundamental",
+    "prompt": "¿Qué instrucción cambia la etiqueta del volumen de D: a DATOS?",
+    "options": [
+      "VOL D: DATOS",
+      "PROMPT DATOS",
+      "REN D: DATOS",
+      "VER DATOS",
+      "LABEL D: DATOS",
+      "TITLE D: DATOS"
+    ],
+    "correct": 4,
+    "explanation": "LABEL modifica la etiqueta; VOL la consulta."
+  },
+  {
+    "id": "ms-dos-03",
+    "topic": "ms-dos",
+    "level": "fundamental",
+    "prompt": "¿Qué comando crea un directorio nuevo en CMD?",
+    "options": [
+      "RD",
+      "DEL",
+      "REN",
+      "TYPE",
+      "CLS",
+      "MD"
+    ],
+    "correct": 5,
+    "explanation": "MD (MKDIR) crea un directorio."
+  },
+  {
+    "id": "ms-dos-04",
+    "topic": "ms-dos",
+    "level": "fundamental",
+    "prompt": "¿Qué comando permite mostrar los archivos dentro de todos los subdirectorios de la ruta actual?",
+    "options": [
+      "DIR /S",
+      "DIR /P",
+      "DIR /W",
+      "DIR /B",
+      "DIR /O",
+      "DIR /A"
+    ],
+    "correct": 0,
+    "explanation": "/S recorre subdirectorios."
+  },
+  {
+    "id": "ms-dos-05",
+    "topic": "ms-dos",
+    "level": "fundamental",
+    "prompt": "¿Qué instrucción muestra el árbol de carpetas incluyendo archivos?",
+    "options": [
+      "TREE /A",
+      "TREE /F",
+      "DIR /W",
+      "TREE /P",
+      "TREE /S",
+      "DIR /O"
+    ],
+    "correct": 1,
+    "explanation": "/F incluye los archivos en el árbol."
+  },
+  {
+    "id": "ms-dos-06",
+    "topic": "ms-dos",
+    "level": "fundamental",
+    "prompt": "¿Qué comando cambia el indicador de la consola a la ruta actual seguida de >?",
+    "options": [
+      "PROMPT $D$G",
+      "PROMPT $T$G",
+      "PROMPT $P$G",
+      "PROMPT $G$P",
+      "PATH $P$G",
+      "TITLE $P$G"
+    ],
+    "correct": 2,
+    "explanation": "$P es ruta actual y $G representa >."
+  },
+  {
+    "id": "ms-dos-07",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "En C:\\CURSOS\\HTML, ¿cómo mostrar el archivo guia.txt que está directamente en C:\\CURSOS, sin cambiar de directorio?",
+    "options": [
+      "TYPE .\\guia.txt",
+      "TYPE HTML\\guia.txt",
+      "TYPE \\guia.txt",
+      "TYPE ..\\guia.txt",
+      "TYPE ..\\..\\guia.txt",
+      "DIR ..\\guia.txt"
+    ],
+    "correct": 3,
+    "explanation": ".. representa el directorio padre; TYPE muestra el contenido."
+  },
+  {
+    "id": "ms-dos-08",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "En C:\\LAB\\LINUX, ¿cómo mostrar el archivo datos.txt que está directamente en C:\\LAB, sin cambiar de directorio?",
+    "options": [
+      "TYPE .\\datos.txt",
+      "TYPE LINUX\\datos.txt",
+      "TYPE \\datos.txt",
+      "TYPE ..\\..\\datos.txt",
+      "TYPE ..\\datos.txt",
+      "DIR ..\\datos.txt"
+    ],
+    "correct": 4,
+    "explanation": ".. representa el directorio padre; TYPE muestra el contenido."
+  },
+  {
+    "id": "ms-dos-09",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "En C:\\ADMISION\\EXCEL, ¿cómo mostrar el archivo notas.txt que está directamente en C:\\ADMISION, sin cambiar de directorio?",
+    "options": [
+      "TYPE .\\notas.txt",
+      "TYPE EXCEL\\notas.txt",
+      "TYPE \\notas.txt",
+      "TYPE ..\\..\\notas.txt",
+      "DIR ..\\notas.txt",
+      "TYPE ..\\notas.txt"
+    ],
+    "correct": 5,
+    "explanation": ".. representa el directorio padre; TYPE muestra el contenido."
+  },
+  {
+    "id": "ms-dos-10",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "Se desea agregar el atributo de solo lectura a todos los archivos cuyo nombre comienza con LAB y cuya extensión es TXT. ¿Qué comando corresponde?",
+    "options": [
+      "ATTRIB +R LAB*.TXT",
+      "ATTRIB -R LAB*.TXT",
+      "ATTRIB +H LAB*.TXT",
+      "ATTRIB +R *.LAB",
+      "ATTRIB +R *LAB.TXT",
+      "ATTRIB +A LAB*.TXT"
+    ],
+    "correct": 0,
+    "explanation": "+R activa solo lectura; * admite cualquier sufijo."
+  },
+  {
+    "id": "ms-dos-11",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "Se desea agregar el atributo de solo lectura a todos los archivos cuyo nombre comienza con INF y cuya extensión es CSV. ¿Qué comando corresponde?",
+    "options": [
+      "ATTRIB -R INF*.CSV",
+      "ATTRIB +R INF*.CSV",
+      "ATTRIB +H INF*.CSV",
+      "ATTRIB +R *.INF",
+      "ATTRIB +R *INF.CSV",
+      "ATTRIB +A INF*.CSV"
+    ],
+    "correct": 1,
+    "explanation": "+R activa solo lectura; * admite cualquier sufijo."
+  },
+  {
+    "id": "ms-dos-12",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "Se desea agregar el atributo de solo lectura a todos los archivos cuyo nombre comienza con NOT y cuya extensión es DAT. ¿Qué comando corresponde?",
+    "options": [
+      "ATTRIB -R NOT*.DAT",
+      "ATTRIB +H NOT*.DAT",
+      "ATTRIB +R NOT*.DAT",
+      "ATTRIB +R *.NOT",
+      "ATTRIB +R *NOT.DAT",
+      "ATTRIB +A NOT*.DAT"
+    ],
+    "correct": 2,
+    "explanation": "+R activa solo lectura; * admite cualquier sufijo."
+  },
+  {
+    "id": "ms-dos-13",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "¿Qué comando agrega las líneas que contienen ERROR al final de registro.txt, sin borrar su contenido previo?",
+    "options": [
+      "FIND \"ERROR\" eventos.txt > registro.txt",
+      "TYPE registro.txt > eventos.txt",
+      "FIND \"ERROR\" registro.txt > eventos.txt",
+      "FIND \"ERROR\" eventos.txt >> registro.txt",
+      "SORT eventos.txt > registro.txt",
+      "FIND \"ERROR\" eventos.txt < registro.txt"
+    ],
+    "correct": 3,
+    "explanation": ">> agrega a un archivo; > lo sobrescribe."
+  },
+  {
+    "id": "ms-dos-14",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "¿Qué instrucción copia la estructura de carpetas de C:\\ORIGEN a D:\\RESPALDO, incluidas las vacías, sin copiar archivos, en CMD?",
+    "options": [
+      "XCOPY C:\\ORIGEN D:\\RESPALDO /S /I",
+      "COPY C:\\ORIGEN D:\\RESPALDO",
+      "XCOPY C:\\ORIGEN D:\\RESPALDO /E /I",
+      "TREE C:\\ORIGEN > D:\\RESPALDO",
+      "XCOPY C:\\ORIGEN D:\\RESPALDO /T /E /I",
+      "MOVE C:\\ORIGEN D:\\RESPALDO"
+    ],
+    "correct": 4,
+    "explanation": "/T copia la estructura y /E incluye directorios vacíos."
+  },
+  {
+    "id": "ms-dos-15",
+    "topic": "ms-dos",
+    "level": "intermedio",
+    "prompt": "¿Qué instrucción ordena alfabéticamente las líneas de nombres.txt y muestra el resultado paginado sin cambiar el archivo?",
+    "options": [
+      "SORT > nombres.txt | MORE",
+      "TYPE nombres.txt > MORE",
+      "DIR nombres.txt | SORT",
+      "MORE > nombres.txt",
+      "SORT /R < nombres.txt | MORE",
+      "SORT < nombres.txt | MORE"
+    ],
+    "correct": 5,
+    "explanation": "< toma la entrada, | conecta la salida de SORT a MORE; /R invertiría el orden."
+  },
+  {
+    "id": "ms-dos-16",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "La ruta actual es C:\\ALUMNOS\\NOTAS. Existe C:\\ALUMNOS\\FINAL. ¿Qué secuencia mueve reporte.txt al directorio hermano y lo renombra a cierre.txt en una sola operación?",
+    "options": [
+      "MOVE reporte.txt ..\\FINAL\\cierre.txt",
+      "REN reporte.txt ..\\FINAL\\cierre.txt",
+      "MOVE reporte.txt FINAL\\cierre.txt",
+      "COPY reporte.txt ..\\FINAL\\cierre.txt",
+      "MOVE ..\\reporte.txt FINAL\\cierre.txt",
+      "MOVE reporte.txt \\FINAL\\cierre.txt"
+    ],
+    "correct": 0,
+    "explanation": "MOVE permite cambiar la ubicación y el nombre; .. llega al padre.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/dos-alumnos.svg",
+      "alt": "C: contiene ALUMNOS; ALUMNOS contiene NOTAS y FINAL; NOTAS contiene reporte.txt."
+    }
+  },
+  {
+    "id": "ms-dos-17",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "La ruta actual es C:\\DATOS\\ENTRADA. Existe C:\\DATOS\\SALIDA. ¿Qué secuencia mueve reporte.txt al directorio hermano y lo renombra a cierre.txt en una sola operación?",
+    "options": [
+      "REN reporte.txt ..\\SALIDA\\cierre.txt",
+      "MOVE reporte.txt ..\\SALIDA\\cierre.txt",
+      "MOVE reporte.txt SALIDA\\cierre.txt",
+      "COPY reporte.txt ..\\SALIDA\\cierre.txt",
+      "MOVE ..\\reporte.txt SALIDA\\cierre.txt",
+      "MOVE reporte.txt \\SALIDA\\cierre.txt"
+    ],
+    "correct": 1,
+    "explanation": "MOVE permite cambiar la ubicación y el nombre; .. llega al padre.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/dos-datos.svg",
+      "alt": "C: contiene DATOS; DATOS contiene ENTRADA y SALIDA; ENTRADA contiene reporte.txt."
+    }
+  },
+  {
+    "id": "ms-dos-18",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "La ruta actual es C:\\VENTAS\\ENERO. Existe C:\\VENTAS\\FEBRERO. ¿Qué secuencia mueve reporte.txt al directorio hermano y lo renombra a cierre.txt en una sola operación?",
+    "options": [
+      "REN reporte.txt ..\\FEBRERO\\cierre.txt",
+      "MOVE reporte.txt FEBRERO\\cierre.txt",
+      "MOVE reporte.txt ..\\FEBRERO\\cierre.txt",
+      "COPY reporte.txt ..\\FEBRERO\\cierre.txt",
+      "MOVE ..\\reporte.txt FEBRERO\\cierre.txt",
+      "MOVE reporte.txt \\FEBRERO\\cierre.txt"
+    ],
+    "correct": 2,
+    "explanation": "MOVE permite cambiar la ubicación y el nombre; .. llega al padre.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/dos-ventas.svg",
+      "alt": "C: contiene VENTAS; VENTAS contiene ENERO y FEBRERO; ENERO contiene reporte.txt."
+    }
+  },
+  {
+    "id": "ms-dos-19",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "En CMD, lista.txt contiene las tres líneas indicadas. ¿Qué contenido tendrá salida.txt tras ejecutar SORT < lista.txt > salida.txt?",
+    "options": [
+      "ANA → SOL → LUIS",
+      "LUIS → ANA → SOL",
+      "LUIS → SOL → ANA",
+      "ANA → LUIS → SOL",
+      "SOL → ANA → LUIS",
+      "SOL → LUIS → ANA"
+    ],
+    "correct": 3,
+    "explanation": "SORT ordena las líneas ascendentemente y > guarda la salida.",
+    "stimulus": {
+      "kind": "code",
+      "value": "SOL\nANA\nLUIS"
+    }
+  },
+  {
+    "id": "ms-dos-20",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "En CMD, grupo.txt contiene las tres líneas indicadas. ¿Qué contenido tendrá salida.txt tras ejecutar SORT < grupo.txt > salida.txt?",
+    "options": [
+      "BEA → ZOE → DAN",
+      "DAN → BEA → ZOE",
+      "DAN → ZOE → BEA",
+      "ZOE → BEA → DAN",
+      "BEA → DAN → ZOE",
+      "ZOE → DAN → BEA"
+    ],
+    "correct": 4,
+    "explanation": "SORT ordena las líneas ascendentemente y > guarda la salida.",
+    "stimulus": {
+      "kind": "code",
+      "value": "ZOE\nBEA\nDAN"
+    }
+  },
+  {
+    "id": "ms-dos-21",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "En CMD, turno.txt contiene las tres líneas indicadas. ¿Qué contenido tendrá salida.txt tras ejecutar SORT < turno.txt > salida.txt?",
+    "options": [
+      "DOS → UNO → TRES",
+      "TRES → DOS → UNO",
+      "TRES → UNO → DOS",
+      "UNO → DOS → TRES",
+      "UNO → TRES → DOS",
+      "DOS → TRES → UNO"
+    ],
+    "correct": 5,
+    "explanation": "SORT ordena las líneas ascendentemente y > guarda la salida.",
+    "stimulus": {
+      "kind": "code",
+      "value": "TRES\nUNO\nDOS"
+    }
+  },
+  {
+    "id": "ms-dos-22",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "En CMD existen MAT1.TXT, MAT2.TXT, MAT10.TXT, MATA.CSV y OTRO.TXT. ¿Qué comando copia exclusivamente los dos primeros archivos a D:\\COPIA (directorio existente), sin eliminarlos?",
+    "options": [
+      "COPY MAT?.TXT D:\\COPIA",
+      "COPY MAT*.TXT D:\\COPIA",
+      "MOVE MAT?.TXT D:\\COPIA",
+      "COPY MAT?.* D:\\COPIA",
+      "COPY *.TXT D:\\COPIA",
+      "COPY MAT??.TXT D:\\COPIA"
+    ],
+    "correct": 0,
+    "explanation": "Con los nombres indicados, ? selecciona los de un carácter adicional; COPY conserva los originales."
+  },
+  {
+    "id": "ms-dos-23",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "En CMD existen DOC1.TXT, DOC2.TXT, DOC10.TXT, DOCA.CSV y OTRO.TXT. ¿Qué comando copia exclusivamente los dos primeros archivos a D:\\COPIA (directorio existente), sin eliminarlos?",
+    "options": [
+      "COPY DOC*.TXT D:\\COPIA",
+      "COPY DOC?.TXT D:\\COPIA",
+      "MOVE DOC?.TXT D:\\COPIA",
+      "COPY DOC?.* D:\\COPIA",
+      "COPY *.TXT D:\\COPIA",
+      "COPY DOC??.TXT D:\\COPIA"
+    ],
+    "correct": 1,
+    "explanation": "Con los nombres indicados, ? selecciona los de un carácter adicional; COPY conserva los originales."
+  },
+  {
+    "id": "ms-dos-24",
+    "topic": "ms-dos",
+    "level": "avanzado",
+    "prompt": "En CMD existen REG1.TXT, REG2.TXT, REG10.TXT, REGA.CSV y OTRO.TXT. ¿Qué comando copia exclusivamente los dos primeros archivos a D:\\COPIA (directorio existente), sin eliminarlos?",
+    "options": [
+      "COPY REG*.TXT D:\\COPIA",
+      "MOVE REG?.TXT D:\\COPIA",
+      "COPY REG?.TXT D:\\COPIA",
+      "COPY REG?.* D:\\COPIA",
+      "COPY *.TXT D:\\COPIA",
+      "COPY REG??.TXT D:\\COPIA"
+    ],
+    "correct": 2,
+    "explanation": "Con los nombres indicados, ? selecciona los de un carácter adicional; COPY conserva los originales."
+  },
+  {
+    "id": "linux-01",
+    "topic": "linux",
+    "level": "fundamental",
+    "prompt": "¿Qué devuelve pwd -P si el directorio actual se alcanzó mediante un enlace simbólico?",
+    "options": [
+      "La ruta del enlace siempre",
+      "La contraseña",
+      "El contenido del directorio",
+      "La ruta física del directorio",
+      "El nombre de usuario",
+      "La ruta del ejecutable pwd"
+    ],
+    "correct": 3,
+    "explanation": "-P muestra la ruta física sin enlaces simbólicos."
+  },
+  {
+    "id": "linux-02",
+    "topic": "linux",
+    "level": "fundamental",
+    "prompt": "¿Qué comando localiza archivos por nombre dentro de un árbol de directorios?",
+    "options": [
+      "grep",
+      "sort",
+      "cut",
+      "head",
+      "find",
+      "chmod"
+    ],
+    "correct": 4,
+    "explanation": "find recorre rutas y aplica criterios de selección."
+  },
+  {
+    "id": "linux-03",
+    "topic": "linux",
+    "level": "fundamental",
+    "prompt": "¿Qué opción de grep ignora diferencias entre mayúsculas y minúsculas?",
+    "options": [
+      "-n",
+      "-v",
+      "-c",
+      "-r",
+      "-w",
+      "-i"
+    ],
+    "correct": 5,
+    "explanation": "-i hace la comparación insensible a mayúsculas."
+  },
+  {
+    "id": "linux-04",
+    "topic": "linux",
+    "level": "fundamental",
+    "prompt": "¿Qué significa el primer carácter d en la salida de ls -l?",
+    "options": [
+      "Es un directorio",
+      "Es un dispositivo de bloques",
+      "Es un enlace simbólico",
+      "Es un archivo regular",
+      "Es de solo lectura",
+      "Es un archivo oculto"
+    ],
+    "correct": 0,
+    "explanation": "d señala un directorio."
+  },
+  {
+    "id": "linux-05",
+    "topic": "linux",
+    "level": "fundamental",
+    "prompt": "¿Qué instrucción muestra las últimas cinco líneas de registro.txt?",
+    "options": [
+      "head -n 5 registro.txt",
+      "tail -n 5 registro.txt",
+      "cat -n 5 registro.txt",
+      "sort -n 5 registro.txt",
+      "cut -n 5 registro.txt",
+      "grep -n 5 registro.txt"
+    ],
+    "correct": 1,
+    "explanation": "tail -n especifica cuántas líneas finales mostrar."
+  },
+  {
+    "id": "linux-06",
+    "topic": "linux",
+    "level": "fundamental",
+    "prompt": "¿Qué opción de ls permite incluir nombres que comienzan con punto?",
+    "options": [
+      "-l",
+      "-h",
+      "-a",
+      "-t",
+      "-r",
+      "-S"
+    ],
+    "correct": 2,
+    "explanation": "-a incluye entradas ocultas."
+  },
+  {
+    "id": "linux-07",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "¿Qué máscara octal establece exactamente los permisos rw-r----- en un archivo?",
+    "options": [
+      "chmod 777 informe.txt",
+      "chmod 644 informe.txt",
+      "chmod 755 informe.txt",
+      "chmod 640 informe.txt",
+      "chmod 600 informe.txt",
+      "chmod 444 informe.txt"
+    ],
+    "correct": 3,
+    "explanation": "Cada tríada suma lectura=4, escritura=2 y ejecución=1."
+  },
+  {
+    "id": "linux-08",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "¿Qué máscara octal establece exactamente los permisos rwxr-x--x en un archivo?",
+    "options": [
+      "chmod 777 informe.txt",
+      "chmod 644 informe.txt",
+      "chmod 755 informe.txt",
+      "chmod 600 informe.txt",
+      "chmod 751 informe.txt",
+      "chmod 444 informe.txt"
+    ],
+    "correct": 4,
+    "explanation": "Cada tríada suma lectura=4, escritura=2 y ejecución=1."
+  },
+  {
+    "id": "linux-09",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "¿Qué máscara octal establece exactamente los permisos rwx---r-- en un archivo?",
+    "options": [
+      "chmod 777 informe.txt",
+      "chmod 644 informe.txt",
+      "chmod 755 informe.txt",
+      "chmod 600 informe.txt",
+      "chmod 444 informe.txt",
+      "chmod 704 informe.txt"
+    ],
+    "correct": 5,
+    "explanation": "Cada tríada suma lectura=4, escritura=2 y ejecución=1."
+  },
+  {
+    "id": "linux-10",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "Un archivo datos.txt contiene campos separados por :. ¿Qué comando extrae exclusivamente el campo 2?",
+    "options": [
+      "cut -d ':' -f 2 datos.txt",
+      "cut -d ':' -c 2 datos.txt",
+      "cut -f 2 datos.txt",
+      "sort -t ':' -k 2 datos.txt",
+      "grep ':' datos.txt",
+      "head -n 2 datos.txt"
+    ],
+    "correct": 0,
+    "explanation": "-d establece el delimitador y -f el número de campo."
+  },
+  {
+    "id": "linux-11",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "Un archivo datos.txt contiene campos separados por ;. ¿Qué comando extrae exclusivamente el campo 3?",
+    "options": [
+      "cut -d ';' -c 3 datos.txt",
+      "cut -d ';' -f 3 datos.txt",
+      "cut -f 3 datos.txt",
+      "sort -t ';' -k 3 datos.txt",
+      "grep ';' datos.txt",
+      "head -n 3 datos.txt"
+    ],
+    "correct": 1,
+    "explanation": "-d establece el delimitador y -f el número de campo."
+  },
+  {
+    "id": "linux-12",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "Un archivo datos.txt contiene campos separados por ,. ¿Qué comando extrae exclusivamente el campo 1?",
+    "options": [
+      "cut -d ',' -c 1 datos.txt",
+      "cut -f 1 datos.txt",
+      "cut -d ',' -f 1 datos.txt",
+      "sort -t ',' -k 1 datos.txt",
+      "grep ',' datos.txt",
+      "head -n 1 datos.txt"
+    ],
+    "correct": 2,
+    "explanation": "-d establece el delimitador y -f el número de campo."
+  },
+  {
+    "id": "linux-13",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "¿Cómo crear un archivo tar comprimido con gzip a partir de la carpeta proyecto?",
+    "options": [
+      "tar -xzf respaldo.tar.gz proyecto",
+      "tar -tf respaldo.tar.gz",
+      "tar -cf respaldo.tar.gz proyecto",
+      "tar -czf respaldo.tar.gz proyecto",
+      "gzip respaldo.tar.gz proyecto",
+      "tar -tzf respaldo.tar.gz proyecto"
+    ],
+    "correct": 3,
+    "explanation": "c crea, z aplica gzip y f identifica el archivo."
+  },
+  {
+    "id": "linux-14",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "¿Qué comando lista el contenido de respaldo.tar.gz sin extraerlo?",
+    "options": [
+      "tar -xzf respaldo.tar.gz",
+      "tar -czf respaldo.tar.gz",
+      "gzip -d respaldo.tar.gz",
+      "cat respaldo.tar.gz",
+      "tar -tzf respaldo.tar.gz",
+      "tar -rf respaldo.tar.gz"
+    ],
+    "correct": 4,
+    "explanation": "t lista el contenido; z indica gzip."
+  },
+  {
+    "id": "linux-15",
+    "topic": "linux",
+    "level": "intermedio",
+    "prompt": "¿Qué instrucción copia el directorio src y su contenido en destino existente?",
+    "options": [
+      "cp src destino/",
+      "mv src destino/",
+      "mkdir src destino/",
+      "cat src > destino/",
+      "ln -s src destino/",
+      "cp -r src destino/"
+    ],
+    "correct": 5,
+    "explanation": "cp -r realiza copia recursiva."
+  },
+  {
+    "id": "linux-16",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "El archivo tiene permisos -rwxr-xr--. ¿Cuál es la máscara octal final tras chmod u-x,g+w,o-r archivo?",
+    "options": [
+      "670",
+      "777",
+      "644",
+      "755",
+      "600",
+      "444"
+    ],
+    "correct": 0,
+    "explanation": "Aplica las modificaciones por separado a propietario, grupo y otros; convierte cada tríada a octal."
+  },
+  {
+    "id": "linux-17",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "El archivo tiene permisos -rw-r--r--. ¿Cuál es la máscara octal final tras chmod u+x,g-r,o+w archivo?",
+    "options": [
+      "777",
+      "706",
+      "644",
+      "755",
+      "600",
+      "444"
+    ],
+    "correct": 1,
+    "explanation": "Aplica las modificaciones por separado a propietario, grupo y otros; convierte cada tríada a octal."
+  },
+  {
+    "id": "linux-18",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "El archivo tiene permisos -rwxrwx---. ¿Cuál es la máscara octal final tras chmod u-w,g-x,o+r archivo?",
+    "options": [
+      "777",
+      "644",
+      "564",
+      "755",
+      "600",
+      "444"
+    ],
+    "correct": 2,
+    "explanation": "Aplica las modificaciones por separado a propietario, grupo y otros; convierte cada tríada a octal."
+  },
+  {
+    "id": "linux-19",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "¿Cuál será la salida de sort -t \";\" -k2,2n datos.txt | cut -d \";\" -f1?",
+    "options": [
+      "Luis → Ana → Eva",
+      "Eva → Luis → Ana",
+      "Eva → Ana → Luis",
+      "Luis → Eva → Ana",
+      "Ana → Luis → Eva",
+      "Ana → Eva → Luis"
+    ],
+    "correct": 3,
+    "explanation": "sort ordena numéricamente el segundo campo; cut devuelve el primero.",
+    "stimulus": {
+      "kind": "code",
+      "value": "Ana;18\nLuis;5\nEva;12"
+    }
+  },
+  {
+    "id": "linux-20",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "¿Cuál será la salida de sort -t \";\" -k2,2n datos.txt | cut -d \";\" -f1?",
+    "options": [
+      "Sol → Paz → Luz",
+      "Luz → Sol → Paz",
+      "Luz → Paz → Sol",
+      "Paz → Sol → Luz",
+      "Sol → Luz → Paz",
+      "Paz → Luz → Sol"
+    ],
+    "correct": 4,
+    "explanation": "sort ordena numéricamente el segundo campo; cut devuelve el primero.",
+    "stimulus": {
+      "kind": "code",
+      "value": "Sol;9\nPaz;30\nLuz;11"
+    }
+  },
+  {
+    "id": "linux-21",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "¿Cuál será la salida de sort -t \";\" -k2,2n datos.txt | cut -d \";\" -f1?",
+    "options": [
+      "Nora → Omar → Sara",
+      "Sara → Nora → Omar",
+      "Sara → Omar → Nora",
+      "Omar → Nora → Sara",
+      "Omar → Sara → Nora",
+      "Nora → Sara → Omar"
+    ],
+    "correct": 5,
+    "explanation": "sort ordena numéricamente el segundo campo; cut devuelve el primero.",
+    "stimulus": {
+      "kind": "code",
+      "value": "Omar;21\nNora;7\nSara;14"
+    }
+  },
+  {
+    "id": "linux-22",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "¿Qué tubería cuenta las líneas de eventos.txt que NO contienen ERROR, sin distinguir mayúsculas?",
+    "options": [
+      "grep -iv \"ERROR\" eventos.txt | wc -l",
+      "grep -i \"ERROR\" eventos.txt | wc -l",
+      "grep -v \"ERROR\" eventos.txt | wc -w",
+      "grep -in \"ERROR\" eventos.txt | wc -l",
+      "grep -iv \"ERROR\" eventos.txt | wc -c",
+      "find eventos.txt -name \"ERROR\" | wc -l"
+    ],
+    "correct": 0,
+    "explanation": "-i ignora mayúsculas, -v invierte coincidencias y wc -l cuenta líneas."
+  },
+  {
+    "id": "linux-23",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "¿Qué tubería cuenta las líneas de eventos.txt que NO contienen AVISO, sin distinguir mayúsculas?",
+    "options": [
+      "grep -i \"AVISO\" eventos.txt | wc -l",
+      "grep -iv \"AVISO\" eventos.txt | wc -l",
+      "grep -v \"AVISO\" eventos.txt | wc -w",
+      "grep -in \"AVISO\" eventos.txt | wc -l",
+      "grep -iv \"AVISO\" eventos.txt | wc -c",
+      "find eventos.txt -name \"AVISO\" | wc -l"
+    ],
+    "correct": 1,
+    "explanation": "-i ignora mayúsculas, -v invierte coincidencias y wc -l cuenta líneas."
+  },
+  {
+    "id": "linux-24",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "¿Qué tubería cuenta las líneas de eventos.txt que NO contienen FALLO, sin distinguir mayúsculas?",
+    "options": [
+      "grep -i \"FALLO\" eventos.txt | wc -l",
+      "grep -v \"FALLO\" eventos.txt | wc -w",
+      "grep -iv \"FALLO\" eventos.txt | wc -l",
+      "grep -in \"FALLO\" eventos.txt | wc -l",
+      "grep -iv \"FALLO\" eventos.txt | wc -c",
+      "find eventos.txt -name \"FALLO\" | wc -l"
+    ],
+    "correct": 2,
+    "explanation": "-i ignora mayúsculas, -v invierte coincidencias y wc -l cuenta líneas."
+  },
+  {
+    "id": "linux-25",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "En bash, ¿qué instrucción encuentra recursivamente archivos regulares .txt en proyecto, incluso en subdirectorios, sin buscar texto en su contenido?",
+    "options": [
+      "grep -r \"*.txt\" proyecto",
+      "find proyecto -type d -name \"*.txt\"",
+      "ls proyecto/*.txt",
+      "find proyecto -type f -name '*.txt'",
+      "find proyecto -type f -name \"txt\"",
+      "find proyecto -type l -name \"*.txt\""
+    ],
+    "correct": 3,
+    "explanation": "-type f selecciona archivos regulares; las comillas evitan expansión prematura del patrón."
+  },
+  {
+    "id": "linux-26",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "En bash, ¿qué instrucción encuentra recursivamente archivos regulares .txt en laboratorio, incluso en subdirectorios, sin buscar texto en su contenido?",
+    "options": [
+      "grep -r \"*.txt\" laboratorio",
+      "find laboratorio -type d -name \"*.txt\"",
+      "ls laboratorio/*.txt",
+      "find laboratorio -type f -name \"txt\"",
+      "find laboratorio -type f -name '*.txt'",
+      "find laboratorio -type l -name \"*.txt\""
+    ],
+    "correct": 4,
+    "explanation": "-type f selecciona archivos regulares; las comillas evitan expansión prematura del patrón."
+  },
+  {
+    "id": "linux-27",
+    "topic": "linux",
+    "level": "avanzado",
+    "prompt": "En bash, ¿qué instrucción encuentra recursivamente archivos regulares .txt en curso, incluso en subdirectorios, sin buscar texto en su contenido?",
+    "options": [
+      "grep -r \"*.txt\" curso",
+      "find curso -type d -name \"*.txt\"",
+      "ls curso/*.txt",
+      "find curso -type f -name \"txt\"",
+      "find curso -type l -name \"*.txt\"",
+      "find curso -type f -name '*.txt'"
+    ],
+    "correct": 5,
+    "explanation": "-type f selecciona archivos regulares; las comillas evitan expansión prematura del patrón."
+  },
+  {
+    "id": "excel-01",
+    "topic": "excel",
+    "level": "fundamental",
+    "prompt": "¿Qué función cuenta las celdas numéricas de un rango, excluyendo texto y vacías?",
+    "options": [
+      "CONTAR",
+      "CONTARA",
+      "CONTAR.BLANCO",
+      "SUMA",
+      "PROMEDIO",
+      "MAX"
+    ],
+    "correct": 0,
+    "explanation": "CONTAR cuenta valores numéricos en referencias."
+  },
+  {
+    "id": "excel-02",
+    "topic": "excel",
+    "level": "fundamental",
+    "prompt": "¿Qué referencia conserva la columna B, pero permite cambiar la fila al copiar la fórmula?",
+    "options": [
+      "B$2",
+      "$B2",
+      "$B$2",
+      "B2",
+      "B:B",
+      "$2B"
+    ],
+    "correct": 1,
+    "explanation": "$ antes de B fija la columna, no la fila."
+  },
+  {
+    "id": "excel-03",
+    "topic": "excel",
+    "level": "fundamental",
+    "prompt": "¿Qué función devuelve el promedio de los valores que cumplen un criterio?",
+    "options": [
+      "SUMAR.SI",
+      "CONTAR.SI",
+      "PROMEDIO.SI",
+      "PROMEDIOA",
+      "MAX",
+      "MEDIANA"
+    ],
+    "correct": 2,
+    "explanation": "PROMEDIO.SI calcula la media de las celdas que cumplen el criterio."
+  },
+  {
+    "id": "excel-04",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "¿Qué valor numérico devuelve =(220-3*15)*15%?",
+    "options": [
+      "28.25",
+      "24.25",
+      "488.25",
+      "26.25",
+      "213.25",
+      "2625"
+    ],
+    "correct": 3,
+    "explanation": "Primero la multiplicación dentro del paréntesis, luego la resta y finalmente el 15 %."
+  },
+  {
+    "id": "excel-05",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "¿Qué valor numérico devuelve =(180-4*12)*15%?",
+    "options": [
+      "21.8",
+      "17.8",
+      "316.8",
+      "172.8",
+      "19.8",
+      "1980"
+    ],
+    "correct": 4,
+    "explanation": "Primero la multiplicación dentro del paréntesis, luego la resta y finalmente el 15 %."
+  },
+  {
+    "id": "excel-06",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "¿Qué valor numérico devuelve =(250-5*18)*15%?",
+    "options": [
+      "26",
+      "22",
+      "661.5",
+      "236.5",
+      "2400",
+      "24"
+    ],
+    "correct": 5,
+    "explanation": "Primero la multiplicación dentro del paréntesis, luego la resta y finalmente el 15 %."
+  },
+  {
+    "id": "excel-07",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "Si la fórmula =B5+$F$2 en C5 se copia a E8, ¿qué fórmula queda en la celda destino?",
+    "options": [
+      "=D8+$F$2",
+      "=B8+$F$2",
+      "=D8+$H$5",
+      "=D5+$F$2",
+      "=B5+$F$2",
+      "=D8+F5"
+    ],
+    "correct": 0,
+    "explanation": "Las referencias relativas se desplazan dos columnas y tres filas; las partes con $ permanecen fijas."
+  },
+  {
+    "id": "excel-08",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "Si la fórmula =$B4+C$2 en D4 se copia a F7, ¿qué fórmula queda en la celda destino?",
+    "options": [
+      "=$D7+E$2",
+      "=$B7+E$2",
+      "=$B4+E$2",
+      "=$B7+C$2",
+      "=B7+E5",
+      "=$B4+C$2"
+    ],
+    "correct": 1,
+    "explanation": "Las referencias relativas se desplazan dos columnas y tres filas; las partes con $ permanecen fijas."
+  },
+  {
+    "id": "excel-09",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "Si la fórmula =E6*$D$1 en F6 se copia a H9, ¿qué fórmula queda en la celda destino?",
+    "options": [
+      "=E9*$D$1",
+      "=G9*$F$4",
+      "=G9*$D$1",
+      "=G6*$D$1",
+      "=E6*$D$1",
+      "=G9*D4"
+    ],
+    "correct": 2,
+    "explanation": "Las referencias relativas se desplazan dos columnas y tres filas; las partes con $ permanecen fijas."
+  },
+  {
+    "id": "excel-10",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "Con los datos de A2:A6 indicados, ¿qué devuelve =SUMAR.SI(A2:A6;\">30\")?",
+    "options": [
+      "177",
+      "30",
+      "2",
+      "105",
+      "135",
+      "60"
+    ],
+    "correct": 3,
+    "explanation": "Se suman exclusivamente los valores estrictamente mayores al criterio.",
+    "stimulus": {
+      "kind": "table",
+      "rows": [
+        [
+          "Fila",
+          "A"
+        ],
+        [
+          "2",
+          "12"
+        ],
+        [
+          "3",
+          "30"
+        ],
+        [
+          "4",
+          "45"
+        ],
+        [
+          "5",
+          "30"
+        ],
+        [
+          "6",
+          "60"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "excel-11",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "Con los datos de A2:A6 indicados, ¿qué devuelve =SUMAR.SI(A2:A6;\">16\")?",
+    "options": [
+      "104",
+      "16",
+      "2",
+      "80",
+      "64",
+      "40"
+    ],
+    "correct": 4,
+    "explanation": "Se suman exclusivamente los valores estrictamente mayores al criterio.",
+    "stimulus": {
+      "kind": "table",
+      "rows": [
+        [
+          "Fila",
+          "A"
+        ],
+        [
+          "2",
+          "8"
+        ],
+        [
+          "3",
+          "16"
+        ],
+        [
+          "4",
+          "24"
+        ],
+        [
+          "5",
+          "16"
+        ],
+        [
+          "6",
+          "40"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "excel-12",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "Con los datos de A2:A6 indicados, ¿qué devuelve =SUMAR.SI(A2:A6;\">35\")?",
+    "options": [
+      "210",
+      "35",
+      "2",
+      "155",
+      "70",
+      "120"
+    ],
+    "correct": 5,
+    "explanation": "Se suman exclusivamente los valores estrictamente mayores al criterio.",
+    "stimulus": {
+      "kind": "table",
+      "rows": [
+        [
+          "Fila",
+          "A"
+        ],
+        [
+          "2",
+          "20"
+        ],
+        [
+          "3",
+          "35"
+        ],
+        [
+          "4",
+          "50"
+        ],
+        [
+          "5",
+          "35"
+        ],
+        [
+          "6",
+          "70"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "excel-13",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "¿Qué fórmula cuenta las notas de B2:B20 mayores o iguales a 51?",
+    "options": [
+      "=CONTAR.SI(B2:B20;\">=51\")",
+      "=CONTAR(B2:B20;\">=51\")",
+      "=SUMAR.SI(B2:B20;\">=51\")",
+      "=CONTAR.SI(B2:B20;\"=51\")",
+      "=CONTAR.SI(B2:B20;\">51\")",
+      "=PROMEDIO.SI(B2:B20;\">=51\")"
+    ],
+    "correct": 0,
+    "explanation": "CONTAR.SI usa un criterio textual; >= incluye el límite."
+  },
+  {
+    "id": "excel-14",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "¿Qué fórmula devuelve el segundo mayor valor de A1:A10 en Excel en español?",
+    "options": [
+      "=MAX(A1:A10;2)",
+      "=K.ESIMO.MAYOR(A1:A10;2)",
+      "=MIN(A1:A10;2)",
+      "=K.ESIMO.MENOR(A1:A10;2)",
+      "=CONTAR.SI(A1:A10;2)",
+      "=MEDIANA(A1:A10)"
+    ],
+    "correct": 1,
+    "explanation": "K.ESIMO.MAYOR obtiene el valor en la posición indicada del orden descendente."
+  },
+  {
+    "id": "excel-15",
+    "topic": "excel",
+    "level": "intermedio",
+    "prompt": "¿Qué fórmula concatena A2 y B2 separados por un espacio?",
+    "options": [
+      "=A2+B2",
+      "=A2&B2",
+      "=A2&\" \"&B2",
+      "=A2*B2",
+      "=A2&\";\"&B2",
+      "=SUMA(A2;B2)"
+    ],
+    "correct": 2,
+    "explanation": "& concatena texto; el espacio debe estar explícito entre comillas."
+  },
+  {
+    "id": "excel-16",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "Según los datos y la fórmula, ¿cuál es el resultado?",
+    "options": [
+      "Habilitado",
+      "VERDADERO",
+      "FALSO",
+      "Inhabilitado",
+      "0",
+      "#¡VALOR!"
+    ],
+    "correct": 3,
+    "explanation": "Y exige ambas condiciones; O admite autorización especial aunque no se cumplan las otras.",
+    "stimulus": {
+      "kind": "code",
+      "value": "B2 = 65, C2 = 75%, D2 = No\n=SI(O(Y(B2>=51;C2>=80%);D2=\"Sí\");\"Habilitado\";\"Inhabilitado\")"
+    }
+  },
+  {
+    "id": "excel-17",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "Según los datos y la fórmula, ¿cuál es el resultado?",
+    "options": [
+      "Inhabilitado",
+      "VERDADERO",
+      "FALSO",
+      "0",
+      "Habilitado",
+      "#¡VALOR!"
+    ],
+    "correct": 4,
+    "explanation": "Y exige ambas condiciones; O admite autorización especial aunque no se cumplan las otras.",
+    "stimulus": {
+      "kind": "code",
+      "value": "B2 = 40, C2 = 70%, D2 = Sí\n=SI(O(Y(B2>=51;C2>=80%);D2=\"Sí\");\"Habilitado\";\"Inhabilitado\")"
+    }
+  },
+  {
+    "id": "excel-18",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "Según los datos y la fórmula, ¿cuál es el resultado?",
+    "options": [
+      "Inhabilitado",
+      "VERDADERO",
+      "FALSO",
+      "0",
+      "#¡VALOR!",
+      "Habilitado"
+    ],
+    "correct": 5,
+    "explanation": "Y exige ambas condiciones; O admite autorización especial aunque no se cumplan las otras.",
+    "stimulus": {
+      "kind": "code",
+      "value": "B2 = 51, C2 = 80%, D2 = No\n=SI(O(Y(B2>=51;C2>=80%);D2=\"Sí\");\"Habilitado\";\"Inhabilitado\")"
+    }
+  },
+  {
+    "id": "excel-19",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "La celda B2 contiene 50. ¿Qué devuelve la fórmula mostrada?",
+    "options": [
+      "Reprobado",
+      "Aprobado",
+      "Excelente",
+      "VERDADERO",
+      "0",
+      "#¡VALOR!"
+    ],
+    "correct": 0,
+    "explanation": "El primer SI prueba <51; si no, el segundo prueba <80; en otro caso devuelve Excelente.",
+    "stimulus": {
+      "kind": "code",
+      "value": "=SI(B2<51;\"Reprobado\";SI(B2<80;\"Aprobado\";\"Excelente\"))"
+    }
+  },
+  {
+    "id": "excel-20",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "La celda B2 contiene 79. ¿Qué devuelve la fórmula mostrada?",
+    "options": [
+      "Reprobado",
+      "Aprobado",
+      "Excelente",
+      "VERDADERO",
+      "0",
+      "#¡VALOR!"
+    ],
+    "correct": 1,
+    "explanation": "El primer SI prueba <51; si no, el segundo prueba <80; en otro caso devuelve Excelente.",
+    "stimulus": {
+      "kind": "code",
+      "value": "=SI(B2<51;\"Reprobado\";SI(B2<80;\"Aprobado\";\"Excelente\"))"
+    }
+  },
+  {
+    "id": "excel-21",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "La celda B2 contiene 80. ¿Qué devuelve la fórmula mostrada?",
+    "options": [
+      "Reprobado",
+      "Aprobado",
+      "Excelente",
+      "VERDADERO",
+      "0",
+      "#¡VALOR!"
+    ],
+    "correct": 2,
+    "explanation": "El primer SI prueba <51; si no, el segundo prueba <80; en otro caso devuelve Excelente.",
+    "stimulus": {
+      "kind": "code",
+      "value": "=SI(B2<51;\"Reprobado\";SI(B2<80;\"Aprobado\";\"Excelente\"))"
+    }
+  },
+  {
+    "id": "excel-22",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "¿Qué resultado devuelve =CONTAR.SI.CONJUNTO(B2:B5;\">=51\";C2:C5;\">=80%\")?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correct": 3,
+    "explanation": "Solo se cuentan filas que satisfacen ambos criterios simultáneamente.",
+    "stimulus": {
+      "kind": "table",
+      "rows": [
+        [
+          "Fila",
+          "B: Nota",
+          "C: Asistencia"
+        ],
+        [
+          "2",
+          "55",
+          "80%"
+        ],
+        [
+          "3",
+          "70",
+          "75%"
+        ],
+        [
+          "4",
+          "40",
+          "90%"
+        ],
+        [
+          "5",
+          "51",
+          "80%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "excel-23",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "¿Qué resultado devuelve =CONTAR.SI.CONJUNTO(B2:B5;\">=51\";C2:C5;\">=80%\")?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correct": 4,
+    "explanation": "Solo se cuentan filas que satisfacen ambos criterios simultáneamente.",
+    "stimulus": {
+      "kind": "table",
+      "rows": [
+        [
+          "Fila",
+          "B: Nota",
+          "C: Asistencia"
+        ],
+        [
+          "2",
+          "80",
+          "70%"
+        ],
+        [
+          "3",
+          "51",
+          "90%"
+        ],
+        [
+          "4",
+          "50",
+          "100%"
+        ],
+        [
+          "5",
+          "70",
+          "85%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "excel-24",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "¿Qué resultado devuelve =CONTAR.SI.CONJUNTO(B2:B5;\">=51\";C2:C5;\">=80%\")?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correct": 5,
+    "explanation": "Solo se cuentan filas que satisfacen ambos criterios simultáneamente.",
+    "stimulus": {
+      "kind": "table",
+      "rows": [
+        [
+          "Fila",
+          "B: Nota",
+          "C: Asistencia"
+        ],
+        [
+          "2",
+          "30",
+          "70%"
+        ],
+        [
+          "3",
+          "90",
+          "90%"
+        ],
+        [
+          "4",
+          "51",
+          "79%"
+        ],
+        [
+          "5",
+          "60",
+          "80%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "excel-25",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "En B2 está el precio unitario y en C2 la cantidad. Se aplica 10% de descuento si el subtotal es al menos 450 Bs. ¿Qué devuelve la fórmula?",
+    "options": [
+      "432 Bs",
+      "490 Bs",
+      "384 Bs",
+      "600 Bs",
+      "470 Bs",
+      "48 Bs"
+    ],
+    "correct": 0,
+    "explanation": "Se calcula precio por cantidad y se aplica el descuento solo si alcanza el umbral.",
+    "stimulus": {
+      "kind": "code",
+      "value": "B2=120; C2=4\n=SI(B2*C2>=450;B2*C2*90%;B2*C2)"
+    }
+  },
+  {
+    "id": "excel-26",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "En B2 está el precio unitario y en C2 la cantidad. Se aplica 10% de descuento si el subtotal es al menos 450 Bs. ¿Qué devuelve la fórmula?",
+    "options": [
+      "435 Bs",
+      "425 Bs",
+      "340 Bs",
+      "510 Bs",
+      "415 Bs",
+      "42.5 Bs"
+    ],
+    "correct": 1,
+    "explanation": "Se calcula precio por cantidad y se aplica el descuento solo si alcanza el umbral.",
+    "stimulus": {
+      "kind": "code",
+      "value": "B2=85; C2=5\n=SI(B2*C2>=450;B2*C2*90%;B2*C2)"
+    }
+  },
+  {
+    "id": "excel-27",
+    "topic": "excel",
+    "level": "avanzado",
+    "prompt": "En B2 está el precio unitario y en C2 la cantidad. Se aplica 10% de descuento si el subtotal es al menos 450 Bs. ¿Qué devuelve la fórmula?",
+    "options": [
+      "760 Bs",
+      "600 Bs",
+      "675 Bs",
+      "1000 Bs",
+      "740 Bs",
+      "75 Bs"
+    ],
+    "correct": 2,
+    "explanation": "Se calcula precio por cantidad y se aplica el descuento solo si alcanza el umbral.",
+    "stimulus": {
+      "kind": "code",
+      "value": "B2=250; C2=3\n=SI(B2*C2>=450;B2*C2*90%;B2*C2)"
+    }
+  },
+  {
+    "id": "latex-01",
+    "topic": "latex",
+    "level": "fundamental",
+    "prompt": "¿Qué comando define la clase del documento LaTeX?",
+    "options": [
+      "\\usepackage{article}",
+      "\\begin{article}",
+      "\\class{article}",
+      "\\documentclass{article}",
+      "\\title{article}",
+      "\\document{article}"
+    ],
+    "correct": 3,
+    "explanation": "documentclass determina la clase."
+  },
+  {
+    "id": "latex-02",
+    "topic": "latex",
+    "level": "fundamental",
+    "prompt": "¿Qué carácter inicia un comentario en el código fuente LaTeX?",
+    "options": [
+      "#",
+      "&",
+      "$",
+      "@",
+      "%",
+      "~"
+    ],
+    "correct": 4,
+    "explanation": "% hace que el resto de la línea se ignore."
+  },
+  {
+    "id": "latex-03",
+    "topic": "latex",
+    "level": "fundamental",
+    "prompt": "¿Qué paquete permite incluir imágenes con \\includegraphics?",
+    "options": [
+      "amsmath",
+      "geometry",
+      "xcolor",
+      "hyperref",
+      "array",
+      "graphicx"
+    ],
+    "correct": 5,
+    "explanation": "graphicx proporciona includegraphics."
+  },
+  {
+    "id": "latex-04",
+    "topic": "latex",
+    "level": "fundamental",
+    "prompt": "¿Qué comando imprime el título, autor y fecha previamente declarados?",
+    "options": [
+      "\\maketitle",
+      "\\title",
+      "\\author",
+      "\\date",
+      "\\section",
+      "\\printtitle"
+    ],
+    "correct": 0,
+    "explanation": "maketitle genera el bloque del título."
+  },
+  {
+    "id": "latex-05",
+    "topic": "latex",
+    "level": "fundamental",
+    "prompt": "¿Qué entorno crea una lista numerada?",
+    "options": [
+      "itemize",
+      "enumerate",
+      "description",
+      "tabular",
+      "equation",
+      "verbatim"
+    ],
+    "correct": 1,
+    "explanation": "enumerate numera cada item."
+  },
+  {
+    "id": "latex-06",
+    "topic": "latex",
+    "level": "fundamental",
+    "prompt": "¿Qué comando escribe el símbolo % de manera literal en texto?",
+    "options": [
+      "%",
+      "%%",
+      "\\%",
+      "\\percent{}",
+      "\\text{%}",
+      "\\#"
+    ],
+    "correct": 2,
+    "explanation": "La barra invertida escapa el carácter especial."
+  },
+  {
+    "id": "latex-07",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "¿Qué código en modo matemático produce exactamente la expresión mostrada?",
+    "options": [
+      "\\frac{x^2}{y^2+x+y}",
+      "\\sqrt{x^2+y^2}",
+      "\\frac{x+y}{x^2+y^2}",
+      "\\frac{x^2+y^2}{x+y}",
+      "\\frac{x^2+y^2}{x}+y",
+      "\\frac{(x+y)^2}{x+y}"
+    ],
+    "correct": 3,
+    "explanation": "frac recibe numerador y denominador como argumentos separados.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\frac{x^2+y^2}{x+y}"
+    }
+  },
+  {
+    "id": "latex-08",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "¿Qué código en modo matemático produce exactamente la expresión mostrada?",
+    "options": [
+      "\\frac{a^2}{b^2+a+b}",
+      "\\sqrt{a^2+b^2}",
+      "\\frac{a+b}{a^2+b^2}",
+      "\\frac{a^2+b^2}{a}+b",
+      "\\frac{a^2+b^2}{a+b}",
+      "\\frac{(a+b)^2}{a+b}"
+    ],
+    "correct": 4,
+    "explanation": "frac recibe numerador y denominador como argumentos separados.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\frac{a^2+b^2}{a+b}"
+    }
+  },
+  {
+    "id": "latex-09",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "¿Qué código en modo matemático produce exactamente la expresión mostrada?",
+    "options": [
+      "\\frac{m^2}{n^2+m+n}",
+      "\\sqrt{m^2+n^2}",
+      "\\frac{m+n}{m^2+n^2}",
+      "\\frac{m^2+n^2}{m}+n",
+      "\\frac{(m+n)^2}{m+n}",
+      "\\frac{m^2+n^2}{m+n}"
+    ],
+    "correct": 5,
+    "explanation": "frac recibe numerador y denominador como argumentos separados.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\frac{m^2+n^2}{m+n}"
+    }
+  },
+  {
+    "id": "latex-10",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "Seleccione el código LaTeX que genera la raíz indicada.",
+    "options": [
+      "\\sqrt[3]{x^2+1}",
+      "\\sqrt{3}{x^2+1}",
+      "\\sqrt{x^2+1}",
+      "\\sqrt[3]{x^2}+1",
+      "\\sqrt[4]{x^2+1}",
+      "\\sqrt[3]{x}^2+1"
+    ],
+    "correct": 0,
+    "explanation": "El índice de la raíz va entre corchetes y el radicando completo entre llaves.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\sqrt[3]{x^2+1}"
+    }
+  },
+  {
+    "id": "latex-11",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "Seleccione el código LaTeX que genera la raíz indicada.",
+    "options": [
+      "\\sqrt{4}{a^2+1}",
+      "\\sqrt[4]{a^2+1}",
+      "\\sqrt{a^2+1}",
+      "\\sqrt[4]{a^2}+1",
+      "\\sqrt[5]{a^2+1}",
+      "\\sqrt[4]{a}^2+1"
+    ],
+    "correct": 1,
+    "explanation": "El índice de la raíz va entre corchetes y el radicando completo entre llaves.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\sqrt[4]{a^2+1}"
+    }
+  },
+  {
+    "id": "latex-12",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "Seleccione el código LaTeX que genera la raíz indicada.",
+    "options": [
+      "\\sqrt{5}{t^2+1}",
+      "\\sqrt{t^2+1}",
+      "\\sqrt[5]{t^2+1}",
+      "\\sqrt[5]{t^2}+1",
+      "\\sqrt[6]{t^2+1}",
+      "\\sqrt[5]{t}^2+1"
+    ],
+    "correct": 2,
+    "explanation": "El índice de la raíz va entre corchetes y el radicando completo entre llaves.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\sqrt[5]{t^2+1}"
+    }
+  },
+  {
+    "id": "latex-13",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "¿Qué apertura del entorno tabular define tres columnas alineadas izquierda, centro y derecha?",
+    "options": [
+      "\\begin{tabular}{rcl}",
+      "\\begin{tabular}{ccc}",
+      "\\begin{table}{lcr}",
+      "\\begin{tabular}{lcr}",
+      "\\begin{tabular}{llr}",
+      "\\begin{array}{crl}"
+    ],
+    "correct": 3,
+    "explanation": "l, c y r definen alineaciones de columnas en tabular."
+  },
+  {
+    "id": "latex-14",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "¿Qué código produce un texto rojo usando xcolor?",
+    "options": [
+      "\\textcolor{Aviso}{red}",
+      "\\colorbox{red}{Aviso}",
+      "\\textbf{red}{Aviso}",
+      "\\red{Aviso}",
+      "\\textcolor{red}{Aviso}",
+      "\\textcolor[red]{Aviso}"
+    ],
+    "correct": 4,
+    "explanation": "textcolor recibe color y texto; colorbox cambia el fondo."
+  },
+  {
+    "id": "latex-15",
+    "topic": "latex",
+    "level": "intermedio",
+    "prompt": "¿Qué código crea una sección sin numeración?",
+    "options": [
+      "\\section{Introducción}",
+      "\\subsection{Introducción}",
+      "\\section[]{Introducción}",
+      "\\chapter{Introducción}",
+      "\\title{Introducción}",
+      "\\section*{Introducción}"
+    ],
+    "correct": 5,
+    "explanation": "La variante con asterisco elimina la numeración."
+  },
+  {
+    "id": "latex-16",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "¿Cuál de los códigos reproduce exactamente la sumatoria?",
+    "options": [
+      "\\sum_{k=1}^{n}\\frac{a_{k}^2}{b_{k}}",
+      "\\sum_{k=0}^{n}\\frac{a_{k}^2}{b_{k}}",
+      "\\sum_{k=1}^{n}\\frac{a_{k}}{b_{k}^2}",
+      "\\sum_{n=1}^{k}\\frac{a_{k}^2}{b_{k}}",
+      "\\sum_{k=1}^{n}a_{k}^2b_{k}",
+      "\\prod_{k=1}^{n}\\frac{a_{k}^2}{b_{k}}"
+    ],
+    "correct": 0,
+    "explanation": "Los límites se indican con _ y ^; la potencia pertenece al numerador.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\sum_{k=1}^{n}\\frac{a_{k}^2}{b_{k}}"
+    }
+  },
+  {
+    "id": "latex-17",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "¿Cuál de los códigos reproduce exactamente la sumatoria?",
+    "options": [
+      "\\sum_{i=0}^{m}\\frac{a_{i}^3}{b_{i}}",
+      "\\sum_{i=1}^{m}\\frac{a_{i}^3}{b_{i}}",
+      "\\sum_{i=1}^{m}\\frac{a_{i}}{b_{i}^3}",
+      "\\sum_{m=1}^{i}\\frac{a_{i}^3}{b_{i}}",
+      "\\sum_{i=1}^{m}a_{i}^3b_{i}",
+      "\\prod_{i=1}^{m}\\frac{a_{i}^3}{b_{i}}"
+    ],
+    "correct": 1,
+    "explanation": "Los límites se indican con _ y ^; la potencia pertenece al numerador.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\sum_{i=1}^{m}\\frac{a_{i}^3}{b_{i}}"
+    }
+  },
+  {
+    "id": "latex-18",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "¿Cuál de los códigos reproduce exactamente la sumatoria?",
+    "options": [
+      "\\sum_{j=0}^{N}\\frac{a_{j}^4}{b_{j}}",
+      "\\sum_{j=1}^{N}\\frac{a_{j}}{b_{j}^4}",
+      "\\sum_{j=1}^{N}\\frac{a_{j}^4}{b_{j}}",
+      "\\sum_{N=1}^{j}\\frac{a_{j}^4}{b_{j}}",
+      "\\sum_{j=1}^{N}a_{j}^4b_{j}",
+      "\\prod_{j=1}^{N}\\frac{a_{j}^4}{b_{j}}"
+    ],
+    "correct": 2,
+    "explanation": "Los límites se indican con _ y ^; la potencia pertenece al numerador.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\sum_{j=1}^{N}\\frac{a_{j}^4}{b_{j}}"
+    }
+  },
+  {
+    "id": "latex-19",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "Con amsmath cargado, ¿qué código representa esta matriz con paréntesis?",
+    "options": [
+      "\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}",
+      "\\begin{pmatrix}1&3\\\\2&4\\end{pmatrix}",
+      "\\begin{pmatrix}1&2&3&4\\end{pmatrix}",
+      "\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}",
+      "\\begin{pmatrix}1\\\\2\\\\3\\\\4\\end{pmatrix}",
+      "\\begin{vmatrix}1&2\\\\3&4\\end{vmatrix}"
+    ],
+    "correct": 3,
+    "explanation": "pmatrix genera paréntesis, & separa columnas y \\ separa filas.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}"
+    }
+  },
+  {
+    "id": "latex-20",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "Con amsmath cargado, ¿qué código representa esta matriz con paréntesis?",
+    "options": [
+      "\\begin{bmatrix}2&0\\\\5&1\\end{bmatrix}",
+      "\\begin{pmatrix}2&5\\\\0&1\\end{pmatrix}",
+      "\\begin{pmatrix}2&0&5&1\\end{pmatrix}",
+      "\\begin{pmatrix}2\\\\0\\\\5\\\\1\\end{pmatrix}",
+      "\\begin{pmatrix}2&0\\\\5&1\\end{pmatrix}",
+      "\\begin{vmatrix}2&0\\\\5&1\\end{vmatrix}"
+    ],
+    "correct": 4,
+    "explanation": "pmatrix genera paréntesis, & separa columnas y \\ separa filas.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\begin{pmatrix}2&0\\\\5&1\\end{pmatrix}"
+    }
+  },
+  {
+    "id": "latex-21",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "Con amsmath cargado, ¿qué código representa esta matriz con paréntesis?",
+    "options": [
+      "\\begin{bmatrix}4&7\\\\2&9\\end{bmatrix}",
+      "\\begin{pmatrix}4&2\\\\7&9\\end{pmatrix}",
+      "\\begin{pmatrix}4&7&2&9\\end{pmatrix}",
+      "\\begin{pmatrix}4\\\\7\\\\2\\\\9\\end{pmatrix}",
+      "\\begin{vmatrix}4&7\\\\2&9\\end{vmatrix}",
+      "\\begin{pmatrix}4&7\\\\2&9\\end{pmatrix}"
+    ],
+    "correct": 5,
+    "explanation": "pmatrix genera paréntesis, & separa columnas y \\ separa filas.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\begin{pmatrix}4&7\\\\2&9\\end{pmatrix}"
+    }
+  },
+  {
+    "id": "latex-22",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "Identifique el código que reproduce la expresión, incluidos los delimitadores de tamaño automático y el alcance del cuadrado.",
+    "options": [
+      "\\left(\\frac{x+y}{\\sqrt{x^2+y^2}}\\right)^2",
+      "\\left(\\frac{x+y}{\\sqrt{x^2+y^2}}\\right)",
+      "\\frac{x+y}{\\sqrt{x^2+y^2}^2}",
+      "\\left(\\frac{x+y}{\\sqrt{x^2}+y^2}\\right)^2",
+      "(\\frac{x+y}{\\sqrt{x^2+y^2}})^2",
+      "\\left(\\frac{x+y}{\\sqrt{x^2+y^2}^2}\\right)"
+    ],
+    "correct": 0,
+    "explanation": "left y right ajustan el tamaño; ^2 después de right afecta a toda la expresión.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\left(\\frac{x+y}{\\sqrt{x^2+y^2}}\\right)^2"
+    }
+  },
+  {
+    "id": "latex-23",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "Identifique el código que reproduce la expresión, incluidos los delimitadores de tamaño automático y el alcance del cuadrado.",
+    "options": [
+      "\\left(\\frac{a+b}{\\sqrt{a^2+b^2}}\\right)",
+      "\\left(\\frac{a+b}{\\sqrt{a^2+b^2}}\\right)^2",
+      "\\frac{a+b}{\\sqrt{a^2+b^2}^2}",
+      "\\left(\\frac{a+b}{\\sqrt{a^2}+b^2}\\right)^2",
+      "(\\frac{a+b}{\\sqrt{a^2+b^2}})^2",
+      "\\left(\\frac{a+b}{\\sqrt{a^2+b^2}^2}\\right)"
+    ],
+    "correct": 1,
+    "explanation": "left y right ajustan el tamaño; ^2 después de right afecta a toda la expresión.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\left(\\frac{a+b}{\\sqrt{a^2+b^2}}\\right)^2"
+    }
+  },
+  {
+    "id": "latex-24",
+    "topic": "latex",
+    "level": "avanzado",
+    "prompt": "Identifique el código que reproduce la expresión, incluidos los delimitadores de tamaño automático y el alcance del cuadrado.",
+    "options": [
+      "\\left(\\frac{u+v}{\\sqrt{u^2+v^2}}\\right)",
+      "\\frac{u+v}{\\sqrt{u^2+v^2}^2}",
+      "\\left(\\frac{u+v}{\\sqrt{u^2+v^2}}\\right)^2",
+      "\\left(\\frac{u+v}{\\sqrt{u^2}+v^2}\\right)^2",
+      "(\\frac{u+v}{\\sqrt{u^2+v^2}})^2",
+      "\\left(\\frac{u+v}{\\sqrt{u^2+v^2}^2}\\right)"
+    ],
+    "correct": 2,
+    "explanation": "left y right ajustan el tamaño; ^2 después de right afecta a toda la expresión.",
+    "stimulus": {
+      "kind": "math",
+      "value": "\\left(\\frac{u+v}{\\sqrt{u^2+v^2}}\\right)^2"
+    }
+  },
+  {
+    "id": "html-01",
+    "topic": "html",
+    "level": "fundamental",
+    "prompt": "¿Qué elemento contiene el título que aparece en la pestaña del navegador?",
+    "options": [
+      "<h1>",
+      "<header>",
+      "<meta>",
+      "<title>",
+      "<caption>",
+      "<head>"
+    ],
+    "correct": 3,
+    "explanation": "title define el título del documento dentro de head."
+  },
+  {
+    "id": "html-02",
+    "topic": "html",
+    "level": "fundamental",
+    "prompt": "¿Qué atributo proporciona un texto alternativo a una imagen?",
+    "options": [
+      "src",
+      "href",
+      "title",
+      "name",
+      "alt",
+      "width"
+    ],
+    "correct": 4,
+    "explanation": "alt describe el contenido de la imagen como alternativa textual."
+  },
+  {
+    "id": "html-03",
+    "topic": "html",
+    "level": "fundamental",
+    "prompt": "¿Qué etiqueta representa una celda de encabezado de una tabla?",
+    "options": [
+      "<td>",
+      "<tr>",
+      "<thead>",
+      "<caption>",
+      "<table>",
+      "<th>"
+    ],
+    "correct": 5,
+    "explanation": "th representa una celda de encabezado."
+  },
+  {
+    "id": "html-04",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué código crea una lista ordenada con numeración romana mayúscula que comienza en 3?",
+    "options": [
+      "<ol type=\"I\" start=\"3\">",
+      "<ol type=\"i\" start=\"3\">",
+      "<ol type=\"I\" value=\"3\">",
+      "<ul type=\"I\" start=\"3\">",
+      "<ol type=\"1\" start=\"3\">",
+      "<ol type=\"I\" start=\"4\">"
+    ],
+    "correct": 0,
+    "explanation": "I representa números romanos mayúsculos y start recibe un entero."
+  },
+  {
+    "id": "html-05",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué código crea una lista ordenada con numeración romana mayúscula que comienza en 5?",
+    "options": [
+      "<ol type=\"i\" start=\"5\">",
+      "<ol type=\"I\" start=\"5\">",
+      "<ol type=\"I\" value=\"5\">",
+      "<ul type=\"I\" start=\"5\">",
+      "<ol type=\"1\" start=\"5\">",
+      "<ol type=\"I\" start=\"6\">"
+    ],
+    "correct": 1,
+    "explanation": "I representa números romanos mayúsculos y start recibe un entero."
+  },
+  {
+    "id": "html-06",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué código crea una lista ordenada con numeración romana mayúscula que comienza en 8?",
+    "options": [
+      "<ol type=\"i\" start=\"8\">",
+      "<ol type=\"I\" value=\"8\">",
+      "<ol type=\"I\" start=\"8\">",
+      "<ul type=\"I\" start=\"8\">",
+      "<ol type=\"1\" start=\"8\">",
+      "<ol type=\"I\" start=\"9\">"
+    ],
+    "correct": 2,
+    "explanation": "I representa números romanos mayúsculos y start recibe un entero."
+  },
+  {
+    "id": "html-07",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué secuencia de marcadores genera el siguiente código HTML?",
+    "options": [
+      "5, 6, 7",
+      "3, 2, 1",
+      "1, 2, 3",
+      "5, 4, 3",
+      "4, 3, 2",
+      "6, 5, 4"
+    ],
+    "correct": 3,
+    "explanation": "reversed invierte el sentido y start fija el primer marcador.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<ol reversed start=\"5\">\n  <li>A</li><li>B</li><li>C</li>\n</ol>"
+    }
+  },
+  {
+    "id": "html-08",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué secuencia de marcadores genera el siguiente código HTML?",
+    "options": [
+      "6, 7, 8",
+      "3, 2, 1",
+      "1, 2, 3",
+      "5, 4, 3",
+      "6, 5, 4",
+      "7, 6, 5"
+    ],
+    "correct": 4,
+    "explanation": "reversed invierte el sentido y start fija el primer marcador.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<ol reversed start=\"6\">\n  <li>A</li><li>B</li><li>C</li>\n</ol>"
+    }
+  },
+  {
+    "id": "html-09",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué secuencia de marcadores genera el siguiente código HTML?",
+    "options": [
+      "9, 10, 11",
+      "3, 2, 1",
+      "1, 2, 3",
+      "8, 7, 6",
+      "10, 9, 8",
+      "9, 8, 7"
+    ],
+    "correct": 5,
+    "explanation": "reversed invierte el sentido y start fija el primer marcador.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<ol reversed start=\"9\">\n  <li>A</li><li>B</li><li>C</li>\n</ol>"
+    }
+  },
+  {
+    "id": "html-10",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué fragmento crea un enlace interno a un elemento cuyo id es resumen?",
+    "options": [
+      "<a href=\"#resumen\">Ir</a>",
+      "<a href=\"resumen\">Ir</a>",
+      "<a id=\"#resumen\">Ir</a>",
+      "<link href=\"#resumen\">Ir</link>",
+      "<a src=\"#resumen\">Ir</a>",
+      "<a name=\"resumen\">Ir</a>"
+    ],
+    "correct": 0,
+    "explanation": "El fragmento #resumen identifica un elemento del mismo documento."
+  },
+  {
+    "id": "html-11",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué fragmento anida correctamente una lista sin ordenar dentro del mismo elemento A de una lista ordenada?",
+    "options": [
+      "<ol><li>A</li><ul><li>B</li></ul></ol>",
+      "<ol><li>A<ul><li>B</li></ul></li></ol>",
+      "<ol><ul><li>A</li></ul></ol>",
+      "<li><ol>A</ol></li>",
+      "<ol><li>A<ul>B</ul></li></ol>",
+      "<ol><li>A</li></ol><ul><li>B</li></ul>"
+    ],
+    "correct": 1,
+    "explanation": "La sublista debe ser hija del li que la contiene."
+  },
+  {
+    "id": "html-12",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué código crea un enlace a otra página que se abre en un nuevo contexto de navegación?",
+    "options": [
+      "<a src=\"guia.html\" target=\"_blank\">Guía</a>",
+      "<a href=\"guia.html\" target=\"_self\">Guía</a>",
+      "<a href=\"guia.html\" target=\"_blank\">Guía</a>",
+      "<link href=\"guia.html\">Guía</link>",
+      "<a href=\"guia.html\" rel=\"blank\">Guía</a>",
+      "<a href=\"guia.html\" open=\"new\">Guía</a>"
+    ],
+    "correct": 2,
+    "explanation": "target=\"_blank\" solicita un contexto nuevo; href indica el recurso."
+  },
+  {
+    "id": "html-13",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué fragmento usa correctamente una ruta relativa para una imagen en la carpeta hermana img, cuando la página está en docs/ y ambas carpetas comparten padre?",
+    "options": [
+      "<img src=\"img/logo.png\" alt=\"Logo\">",
+      "<img src=\"./img/logo.png\" alt=\"Logo\">",
+      "<img href=\"../img/logo.png\" alt=\"Logo\">",
+      "<img src=\"../img/logo.png\" alt=\"Logo\">",
+      "<img src=\"../docs/logo.png\" alt=\"Logo\">",
+      "<img src=\"../../img/logo.png\" alt=\"Logo\">"
+    ],
+    "correct": 3,
+    "explanation": "../ sube un directorio y luego accede a img."
+  },
+  {
+    "id": "html-14",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Qué código crea una lista alfabética minúscula cuyo primer elemento es c?",
+    "options": [
+      "<ol type=\"A\" start=\"3\">",
+      "<ol type=\"a\" start=\"c\">",
+      "<ul type=\"a\" start=\"3\">",
+      "<ol type=\"a\" value=\"3\">",
+      "<ol type=\"a\" start=\"3\">",
+      "<ol type=\"1\" start=\"3\">"
+    ],
+    "correct": 4,
+    "explanation": "El tipo a establece letras minúsculas y start=3 comienza en c."
+  },
+  {
+    "id": "html-15",
+    "topic": "html",
+    "level": "intermedio",
+    "prompt": "¿Cuál fragmento establece un encabezado de nivel 2 seguido por un párrafo que contiene directamente un elemento strong?",
+    "options": [
+      "<h1>Tema</h1><p><b>Clave</b></p>",
+      "<h2>Tema</h2><p><em>Clave</em></p>",
+      "<h2>Tema</h2><strong><p>Clave</p></strong>",
+      "<title>Tema</title><p>Clave</p>",
+      "<h3>Tema</h3><p><strong>Clave</strong></p>",
+      "<h2>Tema</h2><p><strong>Clave</strong></p>"
+    ],
+    "correct": 5,
+    "explanation": "h2 es el segundo nivel y strong denota importancia fuerte dentro del párrafo."
+  },
+  {
+    "id": "html-16",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Qué fragmento de código corresponde a la celda A de la tabla?",
+    "options": [
+      "<td colspan=\"2\" rowspan=\"2\">A</td>",
+      "<td colspan=\"2\">A</td>",
+      "<td rowspan=\"2\">A</td>",
+      "<td colspan=\"3\" rowspan=\"2\">A</td>",
+      "<td colspan=\"2\" rowspan=\"3\">A</td>",
+      "<tr colspan=\"2\" rowspan=\"2\">A</tr>"
+    ],
+    "correct": 0,
+    "explanation": "colspan combina columnas y rowspan combina filas; ambos pertenecen a td.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/html-celda-0.svg",
+      "alt": "Tabla de 3 filas y 3 columnas; A: fila 1, columna 1, ocupa 2 filas y 2 columnas, B: fila 1, columna 3, ocupa 1 filas y 1 columnas, C: fila 2, columna 3, ocupa 1 filas y 1 columnas, D: fila 3, columna 1, ocupa 1 filas y 1 columnas, E: fila 3, columna 2, ocupa 1 filas y 1 columnas, F: fila 3, columna 3, ocupa 1 filas y 1 columnas"
+    }
+  },
+  {
+    "id": "html-17",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Qué fragmento de código corresponde a la celda A de la tabla?",
+    "options": [
+      "<td colspan=\"3\">A</td>",
+      "<td colspan=\"3\" rowspan=\"2\">A</td>",
+      "<td rowspan=\"2\">A</td>",
+      "<td colspan=\"4\" rowspan=\"2\">A</td>",
+      "<td colspan=\"3\" rowspan=\"3\">A</td>",
+      "<tr colspan=\"3\" rowspan=\"2\">A</tr>"
+    ],
+    "correct": 1,
+    "explanation": "colspan combina columnas y rowspan combina filas; ambos pertenecen a td.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/html-celda-1.svg",
+      "alt": "Tabla de 3 filas y 4 columnas; A: fila 1, columna 1, ocupa 2 filas y 3 columnas, B: fila 1, columna 4, ocupa 1 filas y 1 columnas, C: fila 2, columna 4, ocupa 1 filas y 1 columnas, D: fila 3, columna 1, ocupa 1 filas y 1 columnas, E: fila 3, columna 2, ocupa 1 filas y 1 columnas, F: fila 3, columna 3, ocupa 1 filas y 1 columnas, G: fila 3, columna 4, ocupa 1 filas y 1 columnas"
+    }
+  },
+  {
+    "id": "html-18",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Qué fragmento de código corresponde a la celda A de la tabla?",
+    "options": [
+      "<td colspan=\"2\">A</td>",
+      "<td rowspan=\"3\">A</td>",
+      "<td colspan=\"2\" rowspan=\"3\">A</td>",
+      "<td colspan=\"3\" rowspan=\"3\">A</td>",
+      "<td colspan=\"2\" rowspan=\"4\">A</td>",
+      "<tr colspan=\"2\" rowspan=\"3\">A</tr>"
+    ],
+    "correct": 2,
+    "explanation": "colspan combina columnas y rowspan combina filas; ambos pertenecen a td.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/html-celda-2.svg",
+      "alt": "Tabla de 4 filas y 3 columnas; A: fila 1, columna 1, ocupa 3 filas y 2 columnas, B: fila 1, columna 3, ocupa 1 filas y 1 columnas, C: fila 2, columna 3, ocupa 1 filas y 1 columnas, D: fila 3, columna 3, ocupa 1 filas y 1 columnas, E: fila 4, columna 1, ocupa 1 filas y 1 columnas, F: fila 4, columna 2, ocupa 1 filas y 1 columnas, G: fila 4, columna 3, ocupa 1 filas y 1 columnas"
+    }
+  },
+  {
+    "id": "html-19",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "Dentro de <table>, ¿qué conjunto de filas reproduce exactamente la tabla usando los valores de rowspan y colspan que indica la cuadrícula?",
+    "options": [
+      "<tr><td colspan=\"2\">A</td><td colspan=\"2\">B</td></tr>\n<tr><td>C</td><td>D</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td rowspan=\"2\">B</td></tr>\n<tr><td>C</td><td>D</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"2\">B</td></tr>\n<tr><td>A</td><td>C</td><td>D</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"2\">B</td></tr>\n<tr><td>C</td><td>D</td></tr>",
+      "<tr><td rowspan=\"3\">A</td><td colspan=\"2\">B</td></tr>\n<tr><td>C</td><td>D</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"3\">B</td></tr>\n<tr><td>C</td><td>D</td></tr>"
+    ],
+    "correct": 3,
+    "explanation": "A ocupa dos filas; la segunda fila no debe repetir A. B ocupa las columnas restantes.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/html-filas-0.svg",
+      "alt": "Tabla de 2 filas y 3 columnas; A: fila 1, columna 1, ocupa 2 filas y 1 columnas, B: fila 1, columna 2, ocupa 1 filas y 2 columnas, C: fila 2, columna 2, ocupa 1 filas y 1 columnas, D: fila 2, columna 3, ocupa 1 filas y 1 columnas"
+    }
+  },
+  {
+    "id": "html-20",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "Dentro de <table>, ¿qué conjunto de filas reproduce exactamente la tabla usando los valores de rowspan y colspan que indica la cuadrícula?",
+    "options": [
+      "<tr><td colspan=\"2\">A</td><td colspan=\"3\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td rowspan=\"3\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"3\">B</td></tr>\n<tr><td>A</td><td>C</td><td>D</td><td>E</td></tr>",
+      "<tr><td rowspan=\"3\">A</td><td colspan=\"3\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"3\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"4\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td></tr>"
+    ],
+    "correct": 4,
+    "explanation": "A ocupa dos filas; la segunda fila no debe repetir A. B ocupa las columnas restantes.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/html-filas-1.svg",
+      "alt": "Tabla de 2 filas y 4 columnas; A: fila 1, columna 1, ocupa 2 filas y 1 columnas, B: fila 1, columna 2, ocupa 1 filas y 3 columnas, C: fila 2, columna 2, ocupa 1 filas y 1 columnas, D: fila 2, columna 3, ocupa 1 filas y 1 columnas, E: fila 2, columna 4, ocupa 1 filas y 1 columnas"
+    }
+  },
+  {
+    "id": "html-21",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "Dentro de <table>, ¿qué conjunto de filas reproduce exactamente la tabla usando los valores de rowspan y colspan que indica la cuadrícula?",
+    "options": [
+      "<tr><td colspan=\"2\">A</td><td colspan=\"4\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td><td>F</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td rowspan=\"4\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td><td>F</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"4\">B</td></tr>\n<tr><td>A</td><td>C</td><td>D</td><td>E</td><td>F</td></tr>",
+      "<tr><td rowspan=\"3\">A</td><td colspan=\"4\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td><td>F</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"5\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td><td>F</td></tr>",
+      "<tr><td rowspan=\"2\">A</td><td colspan=\"4\">B</td></tr>\n<tr><td>C</td><td>D</td><td>E</td><td>F</td></tr>"
+    ],
+    "correct": 5,
+    "explanation": "A ocupa dos filas; la segunda fila no debe repetir A. B ocupa las columnas restantes.",
+    "stimulus": {
+      "kind": "image",
+      "value": "assets/questions/html-filas-2.svg",
+      "alt": "Tabla de 2 filas y 5 columnas; A: fila 1, columna 1, ocupa 2 filas y 1 columnas, B: fila 1, columna 2, ocupa 1 filas y 4 columnas, C: fila 2, columna 2, ocupa 1 filas y 1 columnas, D: fila 2, columna 3, ocupa 1 filas y 1 columnas, E: fila 2, columna 4, ocupa 1 filas y 1 columnas, F: fila 2, columna 5, ocupa 1 filas y 1 columnas"
+    }
+  },
+  {
+    "id": "html-22",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Cuántas columnas lógicas tiene la cuadrícula y cuántas celdas td se declaran en el código?",
+    "options": [
+      "3 columnas; 6 celdas",
+      "3 columnas; 7 celdas",
+      "4 columnas; 6 celdas",
+      "2 columnas; 6 celdas",
+      "3 columnas; 9 celdas",
+      "3 columnas; 5 celdas"
+    ],
+    "correct": 0,
+    "explanation": "A cuenta como una celda aunque ocupa n columnas; B también cuenta como una sola. Hay 1+n+(n-1)=2n celdas.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<table>\n<tr><td colspan=\"3\">A</td></tr>\n<tr><td rowspan=\"2\">B</td><td>C</td><td>D</td></tr>\n<tr><td>F</td><td>G</td></tr>\n</table>"
+    }
+  },
+  {
+    "id": "html-23",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Cuántas columnas lógicas tiene la cuadrícula y cuántas celdas td se declaran en el código?",
+    "options": [
+      "4 columnas; 9 celdas",
+      "4 columnas; 8 celdas",
+      "5 columnas; 8 celdas",
+      "3 columnas; 8 celdas",
+      "4 columnas; 12 celdas",
+      "4 columnas; 7 celdas"
+    ],
+    "correct": 1,
+    "explanation": "A cuenta como una celda aunque ocupa n columnas; B también cuenta como una sola. Hay 1+n+(n-1)=2n celdas.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<table>\n<tr><td colspan=\"4\">A</td></tr>\n<tr><td rowspan=\"2\">B</td><td>C</td><td>D</td><td>E</td></tr>\n<tr><td>F</td><td>G</td><td>H</td></tr>\n</table>"
+    }
+  },
+  {
+    "id": "html-24",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Cuántas columnas lógicas tiene la cuadrícula y cuántas celdas td se declaran en el código?",
+    "options": [
+      "5 columnas; 11 celdas",
+      "6 columnas; 10 celdas",
+      "5 columnas; 10 celdas",
+      "4 columnas; 10 celdas",
+      "5 columnas; 15 celdas",
+      "5 columnas; 9 celdas"
+    ],
+    "correct": 2,
+    "explanation": "A cuenta como una celda aunque ocupa n columnas; B también cuenta como una sola. Hay 1+n+(n-1)=2n celdas.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<table>\n<tr><td colspan=\"5\">A</td></tr>\n<tr><td rowspan=\"2\">B</td><td>C</td><td>D</td><td>E</td><td>F</td></tr>\n<tr><td>F</td><td>G</td><td>H</td><td>I</td></tr>\n</table>"
+    }
+  },
+  {
+    "id": "html-25",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Qué marcadores muestra la lista exterior, en el orden de aparición de sus tres elementos?",
+    "options": [
+      "4, 3, 2",
+      "4, 6, 7",
+      "3, 2, 1",
+      "4, 6, 5",
+      "4, 5, 6",
+      "6, 5, 4"
+    ],
+    "correct": 3,
+    "explanation": "value fija el marcador del segundo li; reversed hace que el siguiente disminuya una unidad.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<ol reversed start=\"4\">\n<li>A</li>\n<li value=\"6\">B<ul><li>Detalle</li></ul></li>\n<li>C</li>\n</ol>"
+    }
+  },
+  {
+    "id": "html-26",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Qué marcadores muestra la lista exterior, en el orden de aparición de sus tres elementos?",
+    "options": [
+      "7, 6, 5",
+      "7, 9, 10",
+      "3, 2, 1",
+      "7, 8, 9",
+      "7, 9, 8",
+      "9, 8, 7"
+    ],
+    "correct": 4,
+    "explanation": "value fija el marcador del segundo li; reversed hace que el siguiente disminuya una unidad.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<ol reversed start=\"7\">\n<li>A</li>\n<li value=\"9\">B<ul><li>Detalle</li></ul></li>\n<li>C</li>\n</ol>"
+    }
+  },
+  {
+    "id": "html-27",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "¿Qué marcadores muestra la lista exterior, en el orden de aparición de sus tres elementos?",
+    "options": [
+      "10, 9, 8",
+      "10, 12, 13",
+      "3, 2, 1",
+      "10, 11, 12",
+      "12, 11, 10",
+      "10, 12, 11"
+    ],
+    "correct": 5,
+    "explanation": "value fija el marcador del segundo li; reversed hace que el siguiente disminuya una unidad.",
+    "stimulus": {
+      "kind": "code",
+      "value": "<ol reversed start=\"10\">\n<li>A</li>\n<li value=\"12\">B<ul><li>Detalle</li></ul></li>\n<li>C</li>\n</ol>"
+    }
+  },
+  {
+    "id": "html-28",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "Una tabla HTML tiene cuatro columnas. La primera fila contiene una celda con rowspan=\"3\" y colspan=\"2\", seguida de dos celdas simples. ¿Cuántas celdas simples deben añadirse en cada una de las filas 2 y 3 para completar la cuadrícula?",
+    "options": [
+      "2 en cada fila",
+      "4 en cada fila",
+      "3 en cada fila",
+      "1 en cada fila",
+      "0 en cada fila",
+      "2 en la segunda y 4 en la tercera"
+    ],
+    "correct": 0,
+    "explanation": "Dos columnas están ocupadas durante tres filas; quedan dos libres."
+  },
+  {
+    "id": "html-29",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "Una tabla tiene 5 columnas. En la primera fila hay una celda rowspan=\"2\" colspan=\"3\" y otra colspan=\"2\". ¿Qué estructura completa la segunda fila sin generar columnas adicionales?",
+    "options": [
+      "<tr><td colspan=\"5\">C</td></tr>",
+      "<tr><td colspan=\"2\">C</td></tr>",
+      "<tr><td colspan=\"3\">C</td></tr>",
+      "<tr><td rowspan=\"2\">C</td></tr>",
+      "<tr><td colspan=\"4\">C</td></tr>",
+      "<tr></tr>"
+    ],
+    "correct": 1,
+    "explanation": "Tres columnas están ocupadas por el rowspan; quedan dos para C."
+  },
+  {
+    "id": "html-30",
+    "topic": "html",
+    "level": "avanzado",
+    "prompt": "En una tabla de 6 columnas, una celda de la primera fila ocupa las columnas 1 y 2 durante 2 filas y otra ocupa las columnas 3 y 4 durante 3 filas. ¿Cuántas posiciones quedan libres en la tercera fila?",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "3",
+      "1",
+      "0"
+    ],
+    "correct": 2,
+    "explanation": "La primera celda ya terminó su rowspan; la segunda ocupa dos de seis posiciones."
+  },
+  {
+    "id": "internet-01",
+    "topic": "internet",
+    "level": "fundamental",
+    "prompt": "¿Qué protocolo se utiliza principalmente para transmitir correo electrónico entre servidores?",
+    "options": [
+      "POP3",
+      "IMAP",
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "DNS"
+    ],
+    "correct": 3,
+    "explanation": "SMTP se utiliza para el envío y relevo de correo."
+  },
+  {
+    "id": "internet-02",
+    "topic": "internet",
+    "level": "fundamental",
+    "prompt": "¿Qué servicio traduce nombres de dominio a registros que pueden incluir direcciones IP?",
+    "options": [
+      "DHCP",
+      "FTP",
+      "SMTP",
+      "TLS",
+      "DNS",
+      "VPN"
+    ],
+    "correct": 4,
+    "explanation": "DNS resuelve nombres y devuelve registros asociados."
+  },
+  {
+    "id": "internet-03",
+    "topic": "internet",
+    "level": "fundamental",
+    "prompt": "¿Qué diferencia esencial existe entre navegador y buscador?",
+    "options": [
+      "Ambos son protocolos de red.",
+      "El buscador interpreta HTML local y el navegador indexa la web.",
+      "El navegador asigna IP y el buscador traduce dominios.",
+      "El buscador cifra todo tráfico de red.",
+      "El navegador funciona solo sin Internet.",
+      "El navegador interpreta páginas y el buscador indexa y localiza recursos."
+    ],
+    "correct": 5,
+    "explanation": "Son herramientas distintas: una accede e interpreta recursos y la otra facilita encontrarlos."
+  },
+  {
+    "id": "internet-04",
+    "topic": "internet",
+    "level": "fundamental",
+    "prompt": "¿Cuál es la finalidad habitual de DHCP en una red local?",
+    "options": [
+      "Asignar automáticamente parámetros de red",
+      "Cifrar correo electrónico",
+      "Resolver dominios públicos",
+      "Transferir páginas HTML",
+      "Analizar malware",
+      "Comprimir archivos"
+    ],
+    "correct": 0,
+    "explanation": "DHCP puede asignar IP, máscara, puerta de enlace y DNS."
+  },
+  {
+    "id": "internet-05",
+    "topic": "internet",
+    "level": "fundamental",
+    "prompt": "¿Qué protocolo permite consultar y sincronizar mensajes almacenados en el servidor de correo?",
+    "options": [
+      "SMTP",
+      "IMAP",
+      "FTP",
+      "DNS",
+      "DHCP",
+      "ARP"
+    ],
+    "correct": 1,
+    "explanation": "IMAP permite mantener y sincronizar el estado de mensajes en el servidor."
+  },
+  {
+    "id": "internet-06",
+    "topic": "internet",
+    "level": "fundamental",
+    "prompt": "¿Qué indica HTTPS en una conexión web correctamente validada?",
+    "options": [
+      "Una página sin posibilidad de fraude",
+      "Una red privada sin Internet",
+      "HTTP protegido mediante TLS",
+      "Que el sitio no almacena datos",
+      "Que DNS está desactivado",
+      "Que no existen vulnerabilidades"
+    ],
+    "correct": 2,
+    "explanation": "TLS protege el transporte y autentica el servidor según el certificado."
+  },
+  {
+    "id": "internet-07",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "Un equipo obtiene una IP válida automáticamente, pero los dominios no se resuelven; acceder a una dirección IP conocida sí funciona. ¿Qué servicio conviene revisar primero?",
+    "options": [
+      "SMTP",
+      "POP3",
+      "FTP",
+      "DNS",
+      "HTML",
+      "Bluetooth"
+    ],
+    "correct": 3,
+    "explanation": "La conectividad IP funciona; falla la resolución de nombres."
+  },
+  {
+    "id": "internet-08",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "Un usuario consulta el correo desde dos dispositivos y necesita que las carpetas y mensajes leídos se sincronicen. ¿Qué protocolo es adecuado?",
+    "options": [
+      "SMTP",
+      "POP3 en modo descarga sin sincronización",
+      "FTP",
+      "HTTP sin aplicación de correo",
+      "IMAP",
+      "DHCP"
+    ],
+    "correct": 4,
+    "explanation": "IMAP mantiene el estado de las carpetas y mensajes en el servidor."
+  },
+  {
+    "id": "internet-09",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "¿Cuál es una diferencia entre firewall y antivirus?",
+    "options": [
+      "El firewall elimina siempre todos los virus.",
+      "El antivirus asigna direcciones IP.",
+      "Ambos sustituyen TLS.",
+      "El firewall resuelve DNS.",
+      "El antivirus funciona exclusivamente en routers.",
+      "El firewall filtra tráfico según reglas; el antivirus detecta o bloquea software malicioso."
+    ],
+    "correct": 5,
+    "explanation": "Sus funciones son complementarias."
+  },
+  {
+    "id": "internet-10",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "Un correo imita a la universidad y pide introducir la contraseña en un dominio ajeno. ¿Qué acción es la más adecuada?",
+    "options": [
+      "Acceder al portal por su dirección oficial y verificar el aviso por un canal independiente.",
+      "Enviar la contraseña al remitente.",
+      "Abrir el enlace si el diseño parece real.",
+      "Compartir el enlace con todo el curso.",
+      "Desactivar el antivirus.",
+      "Confiar solo porque hay un candado."
+    ],
+    "correct": 0,
+    "explanation": "Es una señal de phishing; verificar por una vía independiente reduce el riesgo."
+  },
+  {
+    "id": "internet-11",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "¿Qué protege principalmente una VPN bien configurada entre el dispositivo y el servidor VPN?",
+    "options": [
+      "Todos los archivos del dispositivo contra borrado.",
+      "El tráfico que atraviesa el túnel entre esos extremos.",
+      "La identidad frente a cualquier sitio sin excepciones.",
+      "La totalidad del trayecto incluso después del servidor VPN sin TLS.",
+      "Las contraseñas reutilizadas en servicios comprometidos.",
+      "La computadora contra fallas físicas."
+    ],
+    "correct": 1,
+    "explanation": "El cifrado del túnel tiene alcance entre sus extremos; no garantiza protección universal."
+  },
+  {
+    "id": "internet-12",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "¿Qué puerto TCP se utiliza convencionalmente para HTTPS?",
+    "options": [
+      "80",
+      "21",
+      "443",
+      "25",
+      "110",
+      "143"
+    ],
+    "correct": 2,
+    "explanation": "HTTPS utiliza normalmente TCP 443; HTTP convencional usa 80."
+  },
+  {
+    "id": "internet-13",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "¿Qué diferencia existe entre LAN y WAN?",
+    "options": [
+      "LAN usa únicamente fibra y WAN únicamente cobre.",
+      "WAN no puede usar IP.",
+      "LAN es un protocolo de correo.",
+      "LAN cubre un ámbito local; WAN interconecta redes a mayor escala.",
+      "WAN es siempre una red inalámbrica.",
+      "LAN solo conecta un equipo."
+    ],
+    "correct": 3,
+    "explanation": "La diferencia principal es el alcance de interconexión."
+  },
+  {
+    "id": "internet-14",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "¿Qué representa el código HTTP 404?",
+    "options": [
+      "El servidor respondió correctamente con el recurso.",
+      "Se requiere autenticación necesariamente.",
+      "El servidor cambió permanentemente la URL.",
+      "La solicitud fue creada.",
+      "El recurso solicitado no fue encontrado.",
+      "El protocolo DNS falló necesariamente."
+    ],
+    "correct": 4,
+    "explanation": "404 es Not Found en HTTP."
+  },
+  {
+    "id": "internet-15",
+    "topic": "internet",
+    "level": "intermedio",
+    "prompt": "¿Por qué usar una contraseña diferente para cada servicio reduce el riesgo?",
+    "options": [
+      "Evita que cualquier sitio sufra filtraciones.",
+      "Hace innecesaria la autenticación multifactor.",
+      "Impide todo ataque de phishing.",
+      "Cifra automáticamente el correo.",
+      "Elimina la necesidad de actualizar software.",
+      "Una filtración no permite reutilizar directamente esa misma clave en otras cuentas."
+    ],
+    "correct": 5,
+    "explanation": "Reduce el impacto de la reutilización de credenciales filtradas."
+  },
+  {
+    "id": "internet-16",
+    "topic": "internet",
+    "level": "avanzado",
+    "prompt": "Una página muestra un certificado válido para otro dominio. El navegador presenta un aviso de nombre incorrecto. ¿Qué conclusión es técnicamente correcta?",
+    "options": [
+      "No se ha autenticado correctamente el nombre del servidor solicitado; no se debe ignorar el aviso.",
+      "La conexión es segura porque cualquier certificado basta.",
+      "DNS garantiza que el certificado sea correcto.",
+      "El problema se resuelve cambiando a HTTP.",
+      "El aviso demuestra que el sitio contiene malware.",
+      "La conexión es FTP y no HTTPS."
+    ],
+    "correct": 0,
+    "explanation": "TLS requiere que el certificado sea válido para el nombre solicitado."
+  },
+  {
+    "id": "internet-17",
+    "topic": "internet",
+    "level": "avanzado",
+    "prompt": "Un equipo puede resolver el dominio de correo y recibir mensajes por IMAP, pero no enviar. ¿Qué comprobación está más directamente relacionada con el fallo?",
+    "options": [
+      "Cambiar el servidor DNS sin verificarlo",
+      "Configuración y conectividad del servicio SMTP de envío",
+      "Reemplazar IMAP por DHCP",
+      "Modificar el código HTML del navegador",
+      "Desactivar todas las reglas del firewall permanentemente",
+      "Cambiar el servidor FTP"
+    ],
+    "correct": 1,
+    "explanation": "La recepción funciona; el envío depende de SMTP y sus parámetros."
+  },
+  {
+    "id": "internet-18",
+    "topic": "internet",
+    "level": "avanzado",
+    "prompt": "Un usuario visita una página de phishing con HTTPS válido para el dominio del atacante. ¿Qué afirmación distingue correctamente cifrado y confianza?",
+    "options": [
+      "HTTPS demuestra que el contenido es legítimo.",
+      "Un dominio con certificado no puede alojar phishing.",
+      "TLS puede cifrar la conexión al dominio falso sin demostrar que pertenece a la institución suplantada.",
+      "HTTPS impide introducir credenciales en formularios falsos.",
+      "El candado autentica a cualquier organización mencionada en la página.",
+      "TLS sustituye la verificación del nombre de dominio."
+    ],
+    "correct": 2,
+    "explanation": "El certificado acredita el dominio según la validación, no la honestidad de su contenido."
+  }
+]

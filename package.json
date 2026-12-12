@@ -1,0 +1,7 @@
+{
+  "name": "com99-simulador", "version": "1.0.0", "private": true,
+  "scripts": {"start":"ng serve", "build":"ng build", "test":"node scripts/test.mjs", "check":"npm run test && npm run build"},
+  "dependencies": {"@angular/common":"~21.2.0","@angular/compiler":"~21.2.0","@angular/core":"~21.2.0","@angular/platform-browser":"~21.2.0","@angular/router":"~21.2.0","rxjs":"~7.8.2","tslib":"^2.8.1","katex":"^0.16.22"},
+  "devDependencies": {"@angular/build":"~21.2.0","@angular/cli":"~21.2.0","@angular/compiler-cli":"~21.2.0","typescript":"~5.9.3","tailwindcss":"^4.1.0","@tailwindcss/postcss":"^4.1.0","postcss":"^8.5.0","@types/katex":"^0.16.7"},
+  "engines":{"node":"^20.19.0 || ^22.12.0 || ^24.0.0"}
+}
